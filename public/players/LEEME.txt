@@ -1,0 +1,33 @@
+Pon aquí la foto de cada jugador en PNG (cuadrada, ~400x400) con este nombre exacto:
+
+joan-garcia.png   <- Joan García
+wojciech-szczesny.png   <- Wojciech Szczęsny
+marc-andre-ter-stegen.png   <- Marc-André ter Stegen
+jules-kounde.png   <- Jules Koundé
+pau-cubarsi.png   <- Pau Cubarsí
+ronald-araujo.png   <- Ronald Araújo
+alejandro-balde.png   <- Alejandro Balde
+gerard-martin.png   <- Gerard Martín
+eric-garcia.png   <- Eric García
+joao-cancelo.png   <- João Cancelo
+andreas-christensen.png   <- Andreas Christensen
+pedri.png   <- Pedri
+frenkie-de-jong.png   <- Frenkie de Jong
+gavi.png   <- Gavi
+fermin-lopez.png   <- Fermín López
+marc-casado.png   <- Marc Casadó
+dani-olmo.png   <- Dani Olmo
+lamine-yamal.png   <- Lamine Yamal
+raphinha.png   <- Raphinha
+cata-coll.png   <- Cata Coll
+ona-batlle.png   <- Ona Batlle
+irene-paredes.png   <- Irene Paredes
+mapi-leon.png   <- Mapi León
+aitana-bonmati.png   <- Aitana Bonmatí
+alexia-putellas.png   <- Alexia Putellas
+patri-guijarro.png   <- Patri Guijarro
+vicky-lopez.png   <- Vicky López
+caroline-graham-hansen.png   <- Caroline Graham Hansen
+ewa-pajor.png   <- Ewa Pajor
+salma-paralluelo.png   <- Salma Paralluelo
+claudia-pina.png   <- Claudia Pina
